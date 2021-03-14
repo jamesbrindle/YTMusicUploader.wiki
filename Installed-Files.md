@@ -6,7 +6,7 @@
 
 Includes:
 
-* EBQWebView (WebView2 component) App Data
+* EBWebView (WebView2 component) App Data
 * Installers (Current and previous)
 * Updater executable
 * Database
