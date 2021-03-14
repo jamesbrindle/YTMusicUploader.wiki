@@ -1,5 +1,4 @@
-* Auto update
-* Ability to pause and resume
-* Playlist import
+* [Done] Ability to pause and resume
+* [Done] Playlist import
 * Playlist manipulation
-* Auto  
+* Auto update
